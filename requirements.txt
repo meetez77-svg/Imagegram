@@ -1,0 +1,2 @@
+# Runtime dependency used to decode and re-encode public image uploads safely.
+Pillow>=10.0.0
